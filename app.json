@@ -1,0 +1,13 @@
+{
+  "expo": {
+    "name": "NEON STREAM X PRO",
+    "slug": "neon-stream-x-pro",
+    "version": "1.0.0",
+    "orientation": "default",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "android": {"package":"com.seoufi.neonstreamxpro", "minSdkVersion":24, "permissions":["INTERNET"]},
+    "plugins": [["expo-video", {"supportsBackgroundPlayback":false,"supportsPictureInPicture":true}]
+    ]
+  }
+}
